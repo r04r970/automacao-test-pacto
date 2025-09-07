@@ -1,0 +1,183 @@
+{
+  "config": {
+    "configFile": "D:\\_teste_\\automacao-test-pacto\\playwrigt-pacto-tests\\playwright.config.ts",
+    "rootDir": "D:/_teste_/automacao-test-pacto/playwrigt-pacto-tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "reports/playwright"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/playwright/report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "D:/_teste_/automacao-test-pacto/playwrigt-pacto-tests/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/_teste_/automacao-test-pacto/playwrigt-pacto-tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 8,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests\\yahoo-uol.spec.ts",
+      "file": "tests/yahoo-uol.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Testes de busca e UOL",
+          "file": "tests/yahoo-uol.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Busca Pacto Soluções no Yahoo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8391,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-07T02:09:17.745Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\_teste_\\automacao-test-pacto\\playwrigt-pacto-tests\\test-results\\tests-yahoo-uol-Testes-de--bd64a-sca-Pacto-Soluções-no-Yahoo\\video.webm"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\_teste_\\automacao-test-pacto\\playwrigt-pacto-tests\\test-results\\tests-yahoo-uol-Testes-de--bd64a-sca-Pacto-Soluções-no-Yahoo\\video-1.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ab5a14c3908b4cb0d939-b1eaafbe1a9308d4c582",
+              "file": "tests/yahoo-uol.spec.ts",
+              "line": 6,
+              "column": 7
+            },
+            {
+              "title": "Verificar última atualização dos termos de segurança do UOL",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 40200,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Última atualização: Atualização:21 de julho de 2021\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-07T02:09:26.223Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\_teste_\\automacao-test-pacto\\playwrigt-pacto-tests\\test-results\\tests-yahoo-uol-Testes-de--47774--termos-de-segurança-do-UOL\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ab5a14c3908b4cb0d939-7f1619ff67231166ae1e",
+              "file": "tests/yahoo-uol.spec.ts",
+              "line": 37,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-09-07T02:09:16.747Z",
+    "duration": 49939.536,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
